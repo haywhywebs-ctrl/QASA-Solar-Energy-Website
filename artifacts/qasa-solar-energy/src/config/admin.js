@@ -1,0 +1,1 @@
+export const authorizedAdminUid = import.meta.env.VITE_AUTHORIZED_ADMIN_UID || "";

@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "QASA Solar Energy"
+description = "A responsive solar energy storefront for browsing QASA products, making inquiries, placing orders, and managing content through a protected administrator dashboard."
+version = "1.0.0"
+id = "artifacts/qasa-solar-energy"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20795
+
+[services.development]
+run = "pnpm --filter @workspace/qasa-solar-energy run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/qasa-solar-energy", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/qasa-solar-energy/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20795"
+BASE_PATH = "/"

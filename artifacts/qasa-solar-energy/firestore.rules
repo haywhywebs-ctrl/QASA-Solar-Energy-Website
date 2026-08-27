@@ -1,0 +1,78 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.uid == "REPLACE_WITH_AUTHORIZED_ADMIN_UID";
+    }
+
+    // Public catalog and published content can be read by customers.
+    match /products/{productId} {
+      allow read: if resource.data.enabled != false;
+      allow write: if isAdmin();
+    }
+
+    match /categories/{categoryId} {
+      allow read: if resource.data.enabled != false;
+      allow write: if isAdmin();
+    }
+
+    match /promotions/{promotionId} {
+      allow read: if resource.data.enabled != false;
+      allow write: if isAdmin();
+    }
+
+    match /sliders/{sliderId} {
+      allow read: if resource.data.enabled != false;
+      allow write: if isAdmin();
+    }
+
+    match /pages/{pageId} {
+      allow read: if resource.data.enabled != false;
+      allow write: if isAdmin();
+    }
+
+    match /warehouses/{warehouseId} {
+      allow read: if resource.data.enabled != false;
+      allow write: if isAdmin();
+    }
+
+    match /socialMedia/{socialId} {
+      allow read: if resource.data.enabled != false;
+      allow write: if isAdmin();
+    }
+
+    match /settings/{settingId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Customers may submit these records but may never edit or delete them.
+    match /orders/{orderId} {
+      allow create: if request.resource.data.keys().hasAll([
+        "orderNumber", "productId", "productName", "quantity",
+        "customer", "address", "paymentMethod", "notes", "status"
+      ]);
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /inquiries/{inquiryId} {
+      allow create: if request.resource.data.keys().hasAll([
+        "product", "customer", "phone", "whatsapp", "location",
+        "deliveryAddress", "city", "state", "quantity", "budget",
+        "details", "status"
+      ]);
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /announcements/{announcementId} {
+      allow read: if resource.data.enabled != false;
+      allow write: if isAdmin();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

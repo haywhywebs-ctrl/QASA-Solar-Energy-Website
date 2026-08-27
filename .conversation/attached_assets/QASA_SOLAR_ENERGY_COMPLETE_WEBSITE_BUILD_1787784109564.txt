@@ -1,0 +1,1018 @@
+QASA SOLAR ENERGY — COMPLETE WEBSITE BUILD
+
+Build a complete, functional, production-ready website and protected admin dashboard for QASA SOLAR ENERGY from scratch.
+
+IMPORTANT TECHNOLOGY REQUIREMENTS
+
+Use:
+- React
+- Vite
+- JavaScript
+- JSX
+- Tailwind CSS
+- Firebase JavaScript SDK
+- Firebase Authentication
+- Firestore
+- Cloudinary
+
+DO NOT use TypeScript.
+DO NOT create .ts or .tsx files.
+Use .js and .jsx files only.
+
+DO NOT use Replit Database as the application's database.
+
+The complete source code used to build the entire application must remain accessible in the project.
+
+Keep Firebase configuration, Cloudinary configuration and the authorized Admin UID separate from the main application code. Use placeholders for credentials. Never invent credentials.
+
+==================================================
+BRAND
+==================================================
+
+Business name:
+QASA SOLAR ENERGY
+
+Brand colors:
+YELLOW and BLACK
+
+Design:
+Modern, professional, premium, clean, trustworthy and focused on solar energy.
+
+The entire website must be responsive and work properly on mobile phones, tablets and desktop computers.
+
+==================================================
+CUSTOMER ACCOUNTS
+==================================================
+
+Customers must NOT create accounts.
+
+Customers must NOT need to log in.
+
+Customers can:
+- Browse products
+- Search products
+- View product details
+- Make product inquiries
+- Place orders
+- Contact QASA
+- Send orders and inquiries through WhatsApp
+
+Only the administrator uses Firebase Authentication.
+
+==================================================
+HOMEPAGE
+==================================================
+
+Create a complete homepage containing:
+
+- Header
+- QASA branding
+- Navigation
+- Mobile hamburger menu
+- Hero section
+- Solar-panel background
+- Dark overlay over the background
+- Promotional slider
+- Featured products
+- Product categories
+- Promotions
+- Business introduction
+- Why Choose QASA section
+- Product inquiry section
+- Contact section
+- WhatsApp CTA
+- Footer
+
+The homepage hero must use a realistic solar-panel image as its background.
+
+The background must work properly on mobile and desktop.
+
+The administrator must be able to:
+- Upload a homepage background
+- Replace the background
+- Remove the background
+- Enable/disable the background
+
+==================================================
+IMAGE SYSTEM — VERY IMPORTANT
+==================================================
+
+The administrator must ALWAYS select images through the device's native image/file browser.
+
+Use:
+
+<input type="file" accept="image/*">
+
+There must be NO image URL input fields anywhere in the admin dashboard.
+
+The administrator must never have to paste an image URL.
+
+Selected images must be uploaded to Cloudinary.
+
+After upload, save the Cloudinary secure_url in Firestore.
+
+Use Cloudinary for:
+
+- Product images
+- Product gallery images
+- Slider images
+- Homepage background
+- Category images
+- About images
+- Warehouse images
+
+Provide:
+- Image preview
+- Upload progress/loading state
+- Success state
+- Error state
+- Replace image
+- Remove image
+
+Do not use base64 images as the permanent production image-storage system.
+
+==================================================
+ADMIN DASHBOARD
+==================================================
+
+Create a complete protected, mobile-friendly administrator dashboard.
+
+Dashboard sections:
+
+- Dashboard
+- Products
+- Categories
+- Orders
+- Inquiries
+- Promotions
+- Homepage
+- Slider
+- Homepage Background
+- About
+- Business Introduction
+- How To Order
+- Contact
+- Payment / Bank Details
+- Warehouses
+- Delivery
+- Installation
+- Social Media
+- Announcements
+- Settings
+
+The administrator must be able to add, edit, delete, enable, disable and reorder content where appropriate.
+
+==================================================
+DYNAMIC CONTENT RULE
+==================================================
+
+This rule must apply throughout the entire website.
+
+If the administrator adds something:
+DISPLAY IT.
+
+If the administrator edits something:
+UPDATE IT.
+
+If the administrator enables something:
+DISPLAY IT.
+
+If the administrator disables something:
+HIDE IT.
+
+If the administrator deletes something:
+REMOVE IT.
+
+If optional information is empty or has never been configured:
+DO NOT DISPLAY IT.
+
+Never show:
+- Empty labels
+- Empty icons
+- Empty buttons
+- Empty sections
+- Placeholder contact information
+
+This applies to:
+- Email
+- Phone
+- WhatsApp
+- Social media
+- Address
+- Warehouses
+- Payment information
+- About sections
+- Business introduction
+- Promotions
+- Slider
+- Homepage background
+- Announcements
+- Delivery information
+- Installation information
+- Footer information
+
+==================================================
+PRODUCT MANAGEMENT
+==================================================
+
+The administrator can:
+
+- Add products
+- Edit products
+- Delete products
+- Enable/disable products
+- Mark products as featured
+- Mark products as promotion
+- Manage stock
+
+Product fields:
+
+- Product name
+- Description
+- Category
+- Price
+- Previous price
+- Discount
+- Stock quantity
+- Stock status
+- Featured
+- Promotion
+- Installment availability
+- Installment information
+- Specifications
+- Features
+- Main image
+- Gallery images
+
+==================================================
+CUSTOMER PRODUCT EXPERIENCE
+==================================================
+
+Customers can:
+
+- Browse products
+- Search products
+- Filter products
+- Sort products
+- Browse categories
+- View product details
+- Order products
+- Make inquiries
+
+Product cards should display:
+
+- Product image
+- Product name
+- Current price
+- Previous price when applicable
+- Discount
+- Stock status
+- Featured badge when applicable
+- Promotion badge when applicable
+
+Product details must display:
+
+- Product gallery
+- Product name
+- Price
+- Previous price
+- Discount
+- Stock status
+- Description
+- Specifications
+- Features
+- Installment information
+- Promotion information
+- ORDER NOW button
+- MAKE AN INQUIRY button
+
+==================================================
+ORDER SYSTEM
+==================================================
+
+When a customer clicks ORDER NOW, the selected product must automatically be attached to the order.
+
+Order form fields:
+
+- Product
+- Quantity
+- Customer name
+- Phone number
+- WhatsApp number
+- Delivery address
+- City
+- State
+- Payment method
+- Additional notes
+
+Payment methods:
+
+- Cash Payment
+- Installment / Easy Buy
+
+Save orders in Firestore.
+
+Generate a unique order reference number.
+
+Store:
+
+- Order number
+- Product ID
+- Product name
+- Quantity
+- Customer details
+- Address
+- Payment method
+- Notes
+- Timestamp
+- Order status
+
+Order statuses:
+
+- Pending
+- Confirmed
+- Processing
+- Ready / Dispatched
+- Completed
+- Cancelled
+
+The administrator can:
+
+- View orders
+- Search orders
+- Filter orders
+- View order details
+- Update order status
+
+==================================================
+WHATSAPP ORDER
+==================================================
+
+After submitting an order, provide:
+
+SEND ORDER ON WHATSAPP
+
+Generate a pre-filled WhatsApp message containing ALL submitted order information.
+
+The WhatsApp number must be configurable by the administrator.
+
+Do not hardcode the WhatsApp number into components.
+
+If WhatsApp is disabled or not configured, do not display WhatsApp order buttons.
+
+==================================================
+PRODUCT INQUIRY
+==================================================
+
+Create a prominent:
+
+CAN'T FIND YOUR PRODUCT?
+
+feature.
+
+Customers can submit an inquiry for a product they cannot find.
+
+Inquiry form fields:
+
+- Product they are looking for
+- Customer name
+- Phone
+- WhatsApp
+- Location
+- Delivery address
+- City
+- State
+- Quantity
+- Budget
+- Additional details
+
+Save inquiries in Firestore.
+
+Inquiry statuses:
+
+- New
+- Contacted
+- Resolved
+
+The administrator can:
+
+- View inquiries
+- Search inquiries
+- Filter inquiries
+- Update inquiry status
+- View all submitted information
+
+Provide:
+
+SEND INQUIRY ON WHATSAPP
+
+The WhatsApp message must contain every submitted inquiry field.
+
+==================================================
+CATEGORIES
+==================================================
+
+Administrator can:
+
+- Add categories
+- Edit categories
+- Delete categories
+- Enable/disable categories
+- Reorder categories
+
+Category fields:
+
+- Name
+- Description
+- Image
+
+==================================================
+PROMOTIONS
+==================================================
+
+Administrator can:
+
+- Add promotions
+- Edit promotions
+- Delete promotions
+- Enable/disable promotions
+
+Promotion fields:
+
+- Title
+- Description
+- Discount
+- Products
+- Image
+- Start date
+- End date
+
+==================================================
+SLIDER
+==================================================
+
+Administrator can:
+
+- Add slides
+- Edit slides
+- Delete slides
+- Enable/disable slides
+- Reorder slides
+
+Each slide can contain:
+
+- Image
+- Title
+- Description
+- Button text
+- Destination
+
+Slider images must use Cloudinary.
+
+==================================================
+ABOUT PAGE
+==================================================
+
+Create a dedicated About page.
+
+The administrator must be able to completely manage it.
+
+Admin can:
+
+- Add sections
+- Edit sections
+- Delete sections
+- Reorder sections
+- Enable/disable sections
+- Change titles
+- Change text
+- Add images
+- Replace images
+- Remove images
+
+==================================================
+BUSINESS INTRODUCTION
+==================================================
+
+Create a Business Introduction section.
+
+Administrator can:
+
+- Add it
+- Edit it
+- Delete it
+- Enable it
+- Disable it
+
+If it is not configured or is disabled, do not display it.
+
+==================================================
+HOW TO ORDER
+==================================================
+
+Create a dedicated How To Order page.
+
+The administrator must be able to completely change the page.
+
+Admin can edit:
+
+- Page title
+- Ordering steps
+- Text
+- Images
+- Payment instructions
+- Delivery instructions
+- Ordering instructions
+- Sections
+
+Admin can:
+
+- Add sections
+- Delete sections
+- Reorder sections
+- Enable sections
+- Disable sections
+
+==================================================
+CONTACT
+==================================================
+
+Create a Contact page.
+
+Administrator can manage:
+
+- Phone
+- WhatsApp
+- Email
+- Address
+- Opening hours
+- Contact text
+- Social media
+
+Every field is optional.
+
+Empty fields must not appear on the frontend.
+
+==================================================
+PAYMENT / BANK DETAILS
+==================================================
+
+Create a SEPARATE Payment / Bank Details page.
+
+Administrator can manage:
+
+- Bank name
+- Account name
+- Account number
+- Deposit amount
+- Payment instructions
+- Cash payment instructions
+- Installment instructions
+- Additional notes
+
+Do not invent bank details.
+
+If bank information has not been configured, do not display fake information.
+
+==================================================
+WAREHOUSES
+==================================================
+
+Create a Warehouses page.
+
+Administrator can:
+
+- Add warehouses
+- Edit warehouses
+- Delete warehouses
+- Enable/disable warehouses
+- Reorder warehouses
+- Set a default warehouse
+
+Warehouse fields:
+
+- Warehouse name
+- Address
+- Phone
+- WhatsApp
+- Email
+- Opening hours
+- Description
+- Image
+- Optional map/location
+
+Initial warehouse:
+
+QASA Solar Energy Warehouse
+
+Adekunle Fajuyi Way,
+Ikeja GRA,
+Ikeja 101233,
+Lagos, Nigeria
+
+This information must remain completely editable.
+
+==================================================
+DELIVERY
+==================================================
+
+Initial delivery information:
+
+Orders may arrive within:
+
+24 hours
+48 hours
+72 hours
+
+depending on location and distance.
+
+IMPORTANT:
+The correct maximum stated time is 72 HOURS, NOT 74 HOURS.
+
+Administrator must be able to completely edit delivery information.
+
+==================================================
+INSTALLATION
+==================================================
+
+Administrator can manage:
+
+- Installation availability
+- Installation information
+- Engineer information
+- Installation instructions
+- Free installation information
+- Additional notes
+
+==================================================
+INSTALLMENT PAYMENT
+==================================================
+
+Initial installment information:
+
+Total:
+₦250,000
+
+Deposit:
+₦50,000
+
+Monthly payment:
+₦20,000
+
+Duration:
+10 months
+
+Free delivery and installation by the company's engineers.
+
+All of this must be editable by the administrator.
+
+==================================================
+CASH PAYMENT
+==================================================
+
+Initial cash payment information:
+
+Total:
+₦200,000
+
+Deposit:
+₦50,000
+
+Remaining balance is paid to the company account.
+
+Free delivery and installation by the company's engineers.
+
+All of this must be editable.
+
+==================================================
+SOCIAL MEDIA
+==================================================
+
+Administrator can:
+
+- Add social accounts
+- Edit social accounts
+- Delete social accounts
+- Enable/disable social accounts
+- Reorder social accounts
+
+Support:
+
+- Facebook
+- TikTok
+- Instagram
+- YouTube
+- X/Twitter
+- LinkedIn
+- Other
+
+When adding a social account, administrator selects the platform and enters its URL.
+
+The frontend must show the actual recognizable social-media icon/logo for the selected platform.
+
+The administrator must NOT upload social-media logos.
+
+Initial Facebook:
+
+https://www.facebook.com/profile.php?id=61577673615716
+
+Initial WhatsApp:
+
+702 595 0827
+
+Both must be editable, removable and disableable.
+
+==================================================
+MOBILE HAMBURGER MENU
+==================================================
+
+Include:
+
+- Home
+- Products
+- Categories
+- Promotions
+- How To Order
+- Payment / Bank Details
+- Warehouses
+- About
+- Contact
+- Can't Find Your Product?
+
+==================================================
+FOOTER
+==================================================
+
+Create a dynamic footer containing optional:
+
+- QASA branding
+- Email
+- Phone
+- WhatsApp
+- Address
+- Social media
+- Navigation
+- Copyright
+
+Only display information that exists.
+
+==================================================
+INITIAL PRODUCTS
+==================================================
+
+PRODUCT 1:
+
+QASA SPG-500 Eco
+
+Price:
+₦150,000
+
+Specifications:
+
+- Comes with 2 Solar Panels 300watts
+- AC Charger: AC IN 230V 50Hz, DC OUT 15V/3.0A
+- Charging Current: ≤DC3.0A
+- Charging Time: 10~12 hrs
+- USB Output: 5V x2, 15W (max.20W)
+- DC Output: 12V x4, 72W (max.80W)
+- AC Output: 230V x2, 300W (max.330W)
+- Battery: 12V30Ah x1
+- LED Bulb: 12V3W x2
+- Inverter Capacity: 300W
+- AC Output Wave Form: Modified Sine Wave
+- DC Input Voltage: 15~18V
+- AC Charging Current: 3A
+
+PRODUCT 2:
+
+QASA SPG-500VA
+
+Price:
+₦300,000
+
+Specifications:
+
+- Comes with 4 Solar panels 500watts
+- Inverter Capacity: 300W
+- Battery Capacity: 100Ah
+- Output: 12V DC, 5V DC
+- AC Charging Current: 8-15A
+
+PRODUCT 3:
+
+QASA SPG-800+
+
+Price:
+₦550,000
+
+Specifications:
+
+- Comes with 5 Solar panels 800watts
+- Inverter Capacity: 600W
+- Output Wave Form: Pure Sine Wave
+- Input Voltage: 12V DC,145V-275V AC
+- Output Voltage: 230V AC,12V DC,5V DC
+- AC Charging Current: 8-15A
+- Battery: 12V, 200Ah x2
+
+PRODUCT 4:
+
+QASA SPG-1000VA
+
+Create the product but DO NOT invent specifications because complete specifications were not provided.
+
+Leave missing information editable for the administrator.
+
+==================================================
+FIREBASE
+==================================================
+
+Use Firebase Authentication for administrator login.
+
+Use Firestore for application data.
+
+Suggested Firestore collections:
+
+products
+categories
+orders
+inquiries
+promotions
+sliders
+pages
+warehouses
+socialMedia
+announcements
+settings
+
+Protect administrator-controlled data with Firestore security rules.
+
+Customers must not be able to modify administrator-controlled data.
+
+Do not expose private Firebase service-account credentials.
+
+Use a configurable authorized Admin UID.
+
+==================================================
+CLOUDINARY
+==================================================
+
+Create a dedicated Cloudinary configuration/service.
+
+Use an unsigned upload preset for browser image uploads.
+
+Keep Cloudinary configuration separate.
+
+Use:
+
+- Cloud name
+- Upload preset
+- Optional folder
+
+Do not invent real credentials.
+
+The admin image upload system must use the native file browser and Cloudinary.
+
+==================================================
+CONFIGURATION
+==================================================
+
+Create separate configuration files for:
+
+- Firebase
+- Cloudinary
+- Admin authorization
+
+Use placeholders where credentials are required.
+
+Do not put private service-account credentials into frontend code.
+
+==================================================
+FILE STRUCTURE
+==================================================
+
+Use JavaScript/JSX only.
+
+Recommended structure:
+
+src/
+  components/
+  pages/
+  admin/
+  services/
+  config/
+  hooks/
+  utils/
+  assets/
+  styles/
+  App.jsx
+  main.jsx
+
+Also include:
+
+package.json
+vite.config.js
+tailwind.config.js
+firestore.rules
+.env.example
+README.md
+
+DO NOT create:
+.ts
+.tsx
+
+==================================================
+ADMIN USER EXPERIENCE
+==================================================
+
+The admin dashboard must work properly on mobile and desktop.
+
+Include:
+
+- Search
+- Filters
+- Form validation
+- Loading states
+- Success messages
+- Error messages
+- Delete confirmations
+- Empty states
+- Image previews
+- Responsive navigation
+- Clear edit/add forms
+
+==================================================
+SECURITY
+==================================================
+
+Do not expose private Firebase service-account keys.
+
+Do not rely only on hiding admin pages for security.
+
+Use Firebase Authentication and Firestore security rules to protect administrator functionality.
+
+Customers must not be able to modify products, settings, orders, inquiries or other protected data unless explicitly allowed.
+
+==================================================
+DO NOT INVENT INFORMATION
+==================================================
+
+Never invent:
+
+- Product specifications
+- Missing product prices
+- Bank names
+- Account names
+- Account numbers
+- Email addresses
+- Phone numbers
+- Credentials
+- Company claims
+- Missing business information
+
+When information is missing, make it configurable through the admin dashboard.
+
+==================================================
+FINAL BUILD REQUIREMENT
+==================================================
+
+Build the REAL QASA SOLAR ENERGY website and admin dashboard.
+
+Do not build only a mockup.
+
+Do not create buttons that do nothing.
+
+Implement the actual:
+
+- Customer frontend
+- Admin dashboard
+- Firebase Authentication
+- Firestore database
+- Firestore security rules
+- Cloudinary image uploads
+- Product management
+- Category management
+- Promotion management
+- Slider management
+- Homepage management
+- About management
+- Business introduction management
+- How To Order management
+- Contact management
+- Payment information management
+- Warehouse management
+- Delivery management
+- Installation management
+- Social media management
+- Order system
+- Inquiry system
+- WhatsApp order messages
+- WhatsApp inquiry messages
+- Dynamic content
+- Mobile navigation
+- Responsive design
+
+Before considering the project complete, test the main customer flows and administrator flows and fix errors.
+
+Use JavaScript/JSX ONLY.
+Do not create TypeScript files.
